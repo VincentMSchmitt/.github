@@ -1,0 +1,17 @@
+name: Question
+description: Ask how to use something
+labels: [question]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to do?
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: The command or code, and what happened.
+    validations:
+      required: true
