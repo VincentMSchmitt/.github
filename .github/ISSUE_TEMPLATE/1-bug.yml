@@ -1,0 +1,59 @@
+name: Bug report
+description: Something doesn't work as described
+type: Bug
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+      min_length: 20
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I repeat it?
+      description: The command or code you ran, step by step.
+    validations:
+      required: true
+  - type: upload
+    id: file
+    attributes:
+      label: The file that causes it
+      description: A small part of it is enough. Remove anything private first.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version you use, and how you found it.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message
+      description: Paste it unchanged. It's formatted automatically.
+      render: text
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Did you use AI?
+      multiple: true
+      options:
+        - "No"
+        - To find or repeat the bug
+        - To write this report
